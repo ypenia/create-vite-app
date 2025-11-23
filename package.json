@@ -1,10 +1,13 @@
 {
-  "name": "create-vite-app",
+  "name": "@yp/create-vite-app",
   "version": "1.0.0",
   "description": "A CLI tool to quickly create Vite React apps with pre-configured popular libraries and boilerplate code",
   "main": "index.js",
   "bin": {
-    "create-vite-app": "index.js"
+    "@yp/create-vite-app": "index.js"
+  },
+  "scripts": {
+    "publish": "npm publish --registry http://192.168.1.6:4444"
   },
   "keywords": [
     "vite",
@@ -22,12 +25,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/yourusername/create-vite-app.git"
+    "url": "https://github.com/yourusername/@yp/create-vite-app.git"
   },
   "bugs": {
-    "url": "https://github.com/yourusername/create-vite-app/issues"
+    "url": "https://github.com/yourusername/@yp/create-vite-app/issues"
   },
-  "homepage": "https://github.com/yourusername/create-vite-app#readme",
+  "homepage": "https://github.com/yourusername/@yp/create-vite-app#readme",
   "engines": {
     "node": ">=20.19.0 || >=22.12.0"
   },

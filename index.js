@@ -91,7 +91,7 @@ async function updateNodeJs() {
 async function main() {
   // Check Node.js version before proceeding
   await checkNodeVersion();
-  console.log(chalk.cyan("\n🚀 Welcome to create-vite-app\n"));
+  console.log(chalk.cyan("\n🚀 Welcome to @yp/create-vite-app\n"));
 
   const { projectName } = await inquirer.prompt([
     {

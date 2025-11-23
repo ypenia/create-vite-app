@@ -1,4 +1,4 @@
-# create-vite-app
+# @yp/create-vite-app
 
 🚀 A CLI tool to quickly create Vite React applications with pre-configured popular libraries and boilerplate code.
 
@@ -27,21 +27,30 @@
 
 ## Installation
 
-### Global Installation
+## Use local source without publishing:
 ```bash
-npm install -g create-vite-app
+cd e:\....\create-vite-app
+npm install
+npm link     # makes global symlink
+# then
+@yp/create-vite-app --help
+```
+
+### Or Global Installation if publish in local NPM registry
+```bash
+npm install -g @yp/create-vite-app
 ```
 
 ### Direct Usage (npx)
 ```bash
-npx create-vite-app
+npx @yp/create-vite-app
 ```
 
 ## Usage
 
 1. Run the tool:
 ```bash
-create-vite-app
+@yp/create-vite-app
 ```
 
 2. Follow the interactive prompts:
@@ -58,9 +67,9 @@ npm run dev
 ## Example
 
 ```bash
-$ create-vite-app
+$ @yp/create-vite-app
 
-🚀 Welcome to create-vite-app
+🚀 Welcome to @yp/create-vite-app
 
 ? Project name: my-awesome-app
 ? Select libraries to include: 
@@ -130,15 +139,15 @@ The tool automatically checks your Node.js version and:
 
 ### Local Development
 ```bash
-git clone https://github.com/yourusername/create-vite-app.git
-cd create-vite-app
+git clone https://github.com/yourusername/@yp/create-vite-app.git
+cd @yp/create-vite-app
 npm install
 npm link
 ```
 
 ### Testing
 ```bash
-create-vite-app
+@yp/create-vite-app
 ```
 
 ## Contributing
